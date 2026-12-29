@@ -1,0 +1,69 @@
+# Sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# IDEs y editores
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.project
+.classpath
+.settings/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.local
+application-local.yml
+application-local.properties
+appsettings.Local.json
+
+# Java / Spring Boot (Maven & Gradle)
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# C# / .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.nupkg
+*.snupkg
+*.dbmdl
+TestResults/
+
+# SQLite (uso local / desarrollo)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node / Ionic / Angular (futuro módulo web)
+node_modules/
+dist/
+.angular/
+www/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
